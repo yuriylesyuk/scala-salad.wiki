@@ -437,6 +437,7 @@ Vector(Users(1,Janes,25,Developer), Users(1,Watson,25,Manager))
 	  }
 	}    
 	```
+
 ## Deploy and Test the Application
 
 1. To generate .ware file in the sbt prompt execut `package`
