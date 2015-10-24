@@ -451,6 +451,7 @@ Vector(Users(1,Janes,25,Developer), Users(1,Watson,25,Manager))
 	```bash
     container:stop
     ```
+
 > **NOTE:*** To reload automatically when files change, use following sbt command
 > ```bash
 > ~;container:start; container: reload /
