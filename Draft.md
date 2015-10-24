@@ -29,7 +29,6 @@ Add previous command to it.
 mkdir $SALAD_HOME/_downloads
 ```
 
-> **Note:** Open separate Terminal window for Jetty and Derby DB so you can leave their instances running in it.
 
 
 ## Install Jetty
@@ -41,7 +40,7 @@ mkdir $SALAD_HOME/_downloads
 	```
 1. Export JETTY_HOME environment variable
 	```bash
-	export JETTY_HOME=$SALAD_HOME/jetty-distribution-9.3.3.v20151-12
+	export JETTY_HOME=$SALAD_HOME/jetty-distribution-9.3.5.v20151012
 	```
 1. Append `JETTY_HOME/bin` to the `PATH` variable
 	```bash
@@ -49,7 +48,15 @@ mkdir $SALAD_HOME/_downloads
 	```
 **Note:** Add JETTY_HOME definition to the `saladenv.sh` file
 
+## Test Jetty Installation
+
+1. Run `java -jar $JETTY_HOME/start.jar --module=http jetty.http.port=8080` command.
+2. In a browser navigate to `http://localhost:8080/`. Observe response from the server.
+3. To exit the jetty, press `Ctrl+C`
+
 ## Install Derby DB
+
+> **NOTE:** Open separate Terminal window for Derby DB so you can leave its instance running.
 
 1. Download latest Derby DB distribution `db-derby-*-bin.zip` file (i.e., `10.12.1.1`) from http://db.apache.org/derby/releases/ .cgi link into `$SALAD_HOME/_downloads`
 1. Unzip its contents into `$SALAD_HOME`
