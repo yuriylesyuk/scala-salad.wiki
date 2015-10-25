@@ -551,10 +551,12 @@ Argonaut doesn't work out of the box with the Lift. To generate http response fr
 1. On sbt prompt run `package`, then `container:start`.
 
 1. In the browser navigate to `http://localhost:8080/api/v1/users`. You should see as a result the JSON array of Users objects.
-	```json
+
+    ```json
     [{"id":1,"name":"Janes","age":25,"role":"Developer"},{"id":1,"name":"Watson","age":25,"role":"Manager"}]
     ```
 ## Using Postman to interact with REST service
+
 The Postman Google Chrome app to interact with server via JSON. We are going to use `usersecho` request to POST a user object, then use Argonaut for round-trip communication: to unmarchall it into Scala Users object and marchall it back into a JSON response.
     
 The `/api/v1/userecho` service accepts JSON datagram, converts it into scala object using Argonaut, then sends the object, packaging it into an ArgonautResponse.
